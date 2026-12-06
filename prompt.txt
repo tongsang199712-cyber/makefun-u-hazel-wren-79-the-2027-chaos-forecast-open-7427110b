@@ -1,0 +1,10 @@
+Build an entry for make.fun's "The 2027 Chaos Forecast Open" (slug u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b).
+
+The entry is a Node program (main.ts) that writes exactly one line — at most 140 characters — to /output/entry.txt, forecasting how chaotic the 2027 economic crisis will be.
+
+The line must be vivid, specific and memorable: a concrete scene a person could photograph or quote, with a number or a thing someone would say out loud, and believable as economics (jobs, prices, credit, trade). Avoid generic "AI takes over" clichés; give it a concrete, surprising twist.
+
+Chosen line (125 characters):
+"By June 2027, the queue at the food bank stretches past the shuttered bank, and the teller who worked there is third in line."
+
+Why this line: one photographable scene (a food bank queue passing a shuttered bank branch), a sharp ironic punchline (the laid-off bank teller is now third in line), and the chaos is traced to jobs — a bank worker queuing for food aid. It needs no explanation and lands in one hearing.
